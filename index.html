@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JuriX — IA Jurídica</title>
+  <meta name="description" content="JuriX é a IA Jurídica com assinatura: assine (Mercado Pago), ative sua licença e use." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg">
+    <div class="orb orb--1"></div>
+    <div class="orb orb--2"></div>
+    <div class="grid"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top">
+        <div class="brand__mark" aria-hidden="true"><span>JX</span></div>
+        <div class="brand__text">
+          <div class="brand__name">JuriX</div>
+          <div class="brand__tag">IA Jurídica • Assinatura • Ativação</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#recursos">Recursos</a>
+        <a href="#planos">Planos</a>
+        <a href="#ativar">Ativar</a>
+        <a href="#suporte">Suporte</a>
+      </nav>
+
+      <div class="topbar__cta">
+        <a class="btn btn--ghost" href="#ativar">Já tenho licença</a>
+        <a class="btn btn--primary" href="#planos">Assinar</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__left">
+          <div class="pill">
+            <span class="dot"></span>
+            <span>Pagamento principal via Mercado Pago • Pix opcional</span>
+          </div>
+
+          <h1>Menos burocracia. Mais estratégia.</h1>
+          <p class="lead">
+            <strong>JuriX</strong> acelera o fluxo repetitivo: organização, consistência e geração assistida de peças.
+            Assine, ative a licença e use.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#planos">Ver planos</a>
+            <a class="btn btn--ghost" href="#recursos">Ver recursos</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat__k">Checkout confiável</div>
+              <div class="stat__v">Mercado Pago (BR, conhecido)</div>
+            </div>
+            <div class="stat">
+              <div class="stat__k">Controle total</div>
+              <div class="stat__v">Licença validada no servidor</div>
+            </div>
+            <div class="stat">
+              <div class="stat__k">Setup simples</div>
+              <div class="stat__v">Assina e ativa em minutos</div>
+            </div>
+          </div>
+
+          <div class="note">
+            <strong>Nota:</strong> o app valida a assinatura periodicamente. Se a internet cair, pode funcionar offline por um período controlado.
+          </div>
+        </div>
+
+        <div class="hero__right">
+          <div class="panel">
+            <div class="panel__head">
+              <div class="panel__title">Status</div>
+              <div class="chip" id="chipStatus">Aguardando ativação</div>
+            </div>
+
+            <div class="panel__row">
+              <div class="panel__item">
+                <div class="lbl">Licença</div>
+                <div class="val mono" id="licenseMasked">—</div>
+              </div>
+              <div class="panel__item">
+                <div class="lbl">Validade</div>
+                <div class="val" id="validity">—</div>
+              </div>
+            </div>
+
+            <div class="panel__actions">
+              <a class="btn btn--primary" href="#ativar">Ativar agora</a>
+              <a class="btn btn--ghost" href="#planos">Assinar</a>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="miniList">
+              <div class="miniItem">
+                <div class="miniIcon" aria-hidden="true">💳</div>
+                <div>
+                  <div class="miniTitle">Pagamento fácil</div>
+                  <div class="miniText">Checkout via Mercado Pago.</div>
+                </div>
+              </div>
+              <div class="miniItem">
+                <div class="miniIcon" aria-hidden="true">🔐</div>
+                <div>
+                  <div class="miniTitle">Licença controlada</div>
+                  <div class="miniText">Sem validação, o app não libera.</div>
+                </div>
+              </div>
+              <div class="miniItem">
+                <div class="miniIcon" aria-hidden="true">🧾</div>
+                <div>
+                  <div class="miniTitle">Pix opcional</div>
+                  <div class="miniText">Copia chave e manda comprovante.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="fineprint">
+            Ao assinar, você concorda com Termos e Política de Privacidade do JuriX.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="recursos" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Recursos que importam</h2>
+          <p>Sem firula. Só o que melhora seu dia a dia.</p>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <div class="card__icon">📌</div>
+            <h3>Organização inteligente</h3>
+            <p>Estrutura informações por caso/processo e reduz ruído no fluxo.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon">🧠</div>
+            <h3>Geração assistida</h3>
+            <p>Peças com consistência: tópicos, fundamentação e linguagem adequada.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon">🔐</div>
+            <h3>Assinatura & controle</h3>
+            <p>Licença valida no servidor. Você ativa, bloqueia e renova quando quiser.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon">🌐</div>
+            <h3>Modo offline controlado</h3>
+            <p>Funciona offline por um período. Depois, valida novamente.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon">⚡</div>
+            <h3>Setup rápido</h3>
+            <p>Instala, assina e ativa em minutos.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon">🛠️</div>
+            <h3>Atualizações contínuas</h3>
+            <p>Correções e melhorias durante a assinatura.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="planos" class="section section--dark">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Planos</h2>
+          <p>Pagamento principal via Mercado Pago (links você cola depois).</p>
+        </div>
+
+        <div class="plans">
+          <div class="plan">
+            <div class="plan__top">
+              <div class="plan__name">Mensal</div>
+              <div class="plan__price">R$ 97 <span>/mês</span></div>
+              <div class="plan__desc">Cobrança mensal.</div>
+            </div>
+
+            <ul class="plan__list">
+              <li>1 computador por licença</li>
+              <li>Atualizações incluídas</li>
+              <li>Suporte padrão</li>
+            </ul>
+
+            <a class="btn btn--primary w100" id="btnMensal" href="#" data-mp="https://mpago.la/1nbHA1c">
+              Assinar com Mercado Pago
+            </a>
+
+            <div class="hint">Cole aqui o link do checkout mensal do Mercado Pago.</div>
+          </div>
+
+          <div class="plan plan--featured">
+            <div class="ribbon">Mais escolhido</div>
+            <div class="plan__top">
+              <div class="plan__name">Anual</div>
+              <div class="plan__price">R$ 797 <span>/ano</span></div>
+              <div class="plan__desc">Economia + suporte prioritário.</div>
+            </div>
+
+            <ul class="plan__list">
+              <li>1 computador por licença</li>
+              <li>Atualizações incluídas</li>
+              <li>Suporte prioritário</li>
+            </ul>
+
+            <a class="btn btn--primary w100" id="btnAnual" href="#" data-mp="https://mpago.la/129ziL4">
+              Assinar com Mercado Pago
+            </a>
+
+            <div class="hint">Cole aqui o link do checkout anual do Mercado Pago.</div>
+          </div>
+
+          <div class="plan">
+            <div class="plan__top">
+              <div class="plan__name">Pix (manual)</div>
+              <div class="plan__price">R$ 97 <span>/mês</span></div>
+              <div class="plan__desc">Comece sem gateway: ativação manual.</div>
+            </div>
+
+            <ul class="plan__list">
+              <li>Envie o comprovante</li>
+              <li>Receba sua licença</li>
+              <li>Ativação manual</li>
+            </ul>
+
+            <a class="btn btn--ghost w100" id="btnPixWA" href="#">
+              Pagar no Pix (WhatsApp)
+            </a>
+            <div class="hint">Abre seu WhatsApp com mensagem pronta.</div>
+          </div>
+        </div>
+
+        <div class="portalBox">
+          <div>
+            <div class="portalTitle">Gerenciar assinatura</div>
+            <div class="portalText">Trocar cartão, dúvidas ou cancelamento: suporte rápido.</div>
+          </div>
+          <a class="btn btn--ghost" id="btnGerenciar" href="#">
+            Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="ativar" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Ativar licença</h2>
+          <p>Cole sua chave. Depois ligamos esta tela ao servidor real (Oracle) para validar automaticamente.</p>
+        </div>
+
+        <div class="activate">
+          <div class="activate__box">
+            <label for="licenseInput">Chave de licença</label>
+            <input id="licenseInput" class="input mono" placeholder="Ex: JX-9F2K-1A7B-8C3D" autocomplete="off" />
+
+            <div class="row">
+              <button class="btn btn--primary" id="btnAtivar">Ativar</button>
+              <button class="btn btn--ghost" id="btnLimpar">Limpar</button>
+            </div>
+
+            <div id="msg" class="msg"></div>
+
+            <div class="help">
+              <strong>E-mail:</strong> <span class="mono">advogadosinteligentes00@gmail.com</span>
+            </div>
+          </div>
+
+          <div class="activate__info">
+            <div class="infoCard">
+              <h3>Como funciona</h3>
+              <ol>
+                <li>Assina (Mercado Pago) ou paga no Pix</li>
+                <li>Recebe a chave (license key)</li>
+                <li>Cola no app</li>
+                <li>O app valida no servidor e libera</li>
+              </ol>
+            </div>
+
+            <div class="infoCard">
+              <h3>Regras de uso</h3>
+              <ul>
+                <li>1 licença = 1 computador (padrão)</li>
+                <li>Cancelamento a qualquer momento</li>
+                <li>Atualizações durante a assinatura</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="suporte" class="section section--soft">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Suporte</h2>
+          <p>Pagou no Pix? Manda comprovante e a gente ativa.</p>
+        </div>
+
+        <div class="support">
+          <div class="support__box">
+            <h3>Contato</h3>
+            <div class="support__items">
+              <div><span class="k">WhatsApp</span><span class="v mono">(11) 92100-4554</span></div>
+              <div><span class="k">E-mail</span><span class="v mono">advogadosinteligentes00@gmail.com</span></div>
+            </div>
+
+            <div class="divider"></div>
+
+            <h3>Pix (manual)</h3>
+            <p class="small">Chave Pix (copiar):</p>
+            <div class="pixRow">
+              <div class="pix mono" id="pixKey">8fdc8bd8-e9a8-42f0-9f8e-c8f474133416</div>
+              <button class="btn btn--ghost" id="btnCopyPix">Copiar</button>
+            </div>
+
+            <div class="small">
+              Depois do Pix, envie o comprovante no WhatsApp e peça a sua licença.
+            </div>
+          </div>
+
+          <div class="support__box">
+            <h3>FAQ rápido</h3>
+
+            <details>
+              <summary>Como cadastro meu cartão?</summary>
+              <p>Você cadastra no checkout seguro do Mercado Pago (sem colocar dados no site).</p>
+            </details>
+
+            <details>
+              <summary>Como gerencio/cancelo?</summary>
+              <p>Por enquanto, pelo WhatsApp. Depois a gente automatiza com portal/conta do cliente.</p>
+            </details>
+
+            <details>
+              <summary>Funciona sem internet?</summary>
+              <p>Sim, por um período controlado. Depois precisa validar novamente.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="muted">© <span id="year"></span> JuriX</div>
+      <div class="footer__links">
+        <a href="#" onclick="alert('Coloque aqui sua Política de Privacidade.'); return false;">Política</a>
+        <a href="#" onclick="alert('Coloque aqui seus Termos de Uso.'); return false;">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
